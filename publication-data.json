@@ -1,0 +1,212 @@
+[
+  {
+    "id": "mgmp",
+    "type": "peer",
+    "title": "Masked Generative Motion Planning with Geometry-Guided Token Search",
+    "authors": [
+      "Lipeng Zhuang",
+      "Yingdong Ru",
+      "Shiyu Fan",
+      "Edmond S. L. Ho",
+      "Gerardo Aragon-Camarasa",
+      "Paul Henderson"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "year": "2027",
+    "arxiv": "2610.10646",
+    "description": "A masked generative planner that combines parallel discrete trajectory generation with geometry-guided token search to repair trajectories by exploring alternative motion structures, rather than relying exclusively on local continuous refinement.",
+    "bib": "@misc{zhuang2026mgmp,\n  title={Masked Generative Motion Planning with Geometry-Guided Token Search},\n  author={Zhuang, Lipeng and Ru, Yingdong and Fan, Shiyu and Ho, Edmond S. L. and Aragon-Camarasa, Gerardo and Henderson, Paul},\n  year={2026},\n  eprint={2610.10646},\n  archivePrefix={arXiv}\n}",
+    "img": "mgmp-figure1.png",
+    "equal_contributors": [
+      "Lipeng Zhuang",
+      "Yingdong Ru"
+    ],
+    "status": "accepted",
+    "openreview": "https://openreview.net/forum?id=aL9J4dXkWG",
+    "project": "https://anonymous.4open.science/r/MGMP_GGTS-5FC6/README.md"
+  },
+  {
+    "id": "mgp",
+    "type": "peer",
+    "title": "Masked Generative Policy for Robotic Control",
+    "authors": [
+      "Lipeng Zhuang",
+      "Shiyu Fan",
+      "Florent P. Audonnet",
+      "Yingdong Ru",
+      "Edmond S. L. Ho",
+      "Gerardo Aragon-Camarasa",
+      "Paul Henderson"
+    ],
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "year": "2026",
+    "arxiv": "2512.09101",
+    "official": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c0eba8cf88645173049c6f966518ef79-Abstract-Conference.html",
+    "description": "A masked generative framework for visuomotor imitation learning that produces actions in parallel and selectively refines uncertain tokens. MGP-Long maintains a reusable action plan for adaptive execution in long-horizon tasks.",
+    "bib": "@inproceedings{zhuang2026mgp,\n  title={Masked Generative Policy for Robotic Control},\n  author={Zhuang, Lipeng and Fan, Shiyu and Audonnet, Florent P. and Ru, Yingdong and Ho, Edmond S. L. and Aragon-Camarasa, Gerardo and Henderson, Paul},\n  booktitle={International Conference on Learning Representations},\n  year={2026}\n}",
+    "img": "mgp-figure1.png",
+    "equal_contributors": [
+      "Lipeng Zhuang",
+      "Shiyu Fan"
+    ],
+    "project": "https://cvas-ug.github.io/mgp",
+    "openreview": "https://openreview.net/forum?id=KFu4p3pd11",
+    "proceedings": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/c0eba8cf88645173049c6f966518ef79-Abstract-Conference.html"
+  },
+  {
+    "id": "flat",
+    "type": "peer",
+    "title": "Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation",
+    "authors": [
+      "Lipeng Zhuang",
+      "Shiyu Fan",
+      "Yingdong Ru",
+      "Florent P. Audonnet",
+      "Paul Henderson",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+    "year": "2025",
+    "arxiv": "2409.18297",
+    "project": "https://cvas-ug.github.io/flat-n-fold",
+    "description": "A real-world dataset of 2,099 human and robot demonstrations for garment flattening and folding, with synchronized multi-view RGB-D, point clouds and action observations across 44 garments.",
+    "bib": "@inproceedings{zhuang2025flatnfold,\n  title={Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation},\n  author={Zhuang, Lipeng and Fan, Shiyu and Ru, Yingdong and Audonnet, Florent P. and Henderson, Paul and Aragon-Camarasa, Gerardo},\n  booktitle={IEEE International Conference on Robotics and Automation},\n  year={2025},\n  doi={10.1109/ICRA55743.2025.11127794}\n}",
+    "img": "flat-figure1.png",
+    "equal_contributors": [],
+    "doi": "10.1109/ICRA55743.2025.11127794"
+  },
+  {
+    "id": "real2sim",
+    "type": "peer",
+    "title": "Can Real-to-Sim Approaches Capture Dynamic Fabric Behavior for Robotic Fabric Manipulation?",
+    "authors": [
+      "Yingdong Ru",
+      "Lipeng Zhuang",
+      "Zhuo He",
+      "Florent P. Audonnet",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "year": "2025",
+    "arxiv": "2503.16310",
+    "description": "A systematic evaluation of how fabric material parameters identified by Real-to-Sim methods transfer to unseen manipulation actions, comparing simulators and calibration strategies across real robotic experiments.",
+    "bib": "@inproceedings{ru2025real2sim,\n  title={Can Real-to-Sim Approaches Capture Dynamic Fabric Behavior for Robotic Fabric Manipulation?},\n  author={Ru, Yingdong and Zhuang, Lipeng and He, Zhuo and Audonnet, Florent P. and Aragon-Camarasa, Gerardo},\n  booktitle={IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n  year={2025},\n  doi={10.1109/IROS60139.2025.11245811}\n}",
+    "img": "https://arxiv.org/html/2503.16310v1/first_figg.png",
+    "equal_contributors": [],
+    "doi": "10.1109/IROS60139.2025.11245811",
+    "project": "https://cvas-ug.github.io/real2sim-study"
+  },
+  {
+    "id": "eccv",
+    "type": "peer",
+    "title": "Understanding and Mitigating Human-Labelling Errors in Supervised Contrastive Learning",
+    "authors": [
+      "Zijun Long",
+      "Lipeng Zhuang",
+      "George Killick",
+      "Richard McCreadie",
+      "Gerardo Aragon-Camarasa",
+      "Paul Henderson"
+    ],
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "year": "2024",
+    "doi": "10.1007/978-3-031-72949-2_25",
+    "proceedings": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7150_ECCV_2024_paper.php",
+    "arxiv": "2403.06289",
+    "equal_contributors": [],
+    "description": "Investigates the influence of incorrectly labelled examples on supervised contrastive learning and strategies for making representation learning more robust to human-labelling errors.",
+    "thumb_title": "Learning with noisy labels",
+    "thumb_class": "",
+    "thumb_venue": "ECCV 2024",
+    "bib": "@inproceedings{long2024understanding,\n  title={Understanding and Mitigating Human-Labelling Errors in Supervised Contrastive Learning},\n  author={Long, Zijun and Zhuang, Lipeng and Killick, George and McCreadie, Richard and Aragon-Camarasa, Gerardo and Henderson, Paul},\n  booktitle={European Conference on Computer Vision (ECCV)},\n  year={2024},\n  doi={10.1007/978-3-031-72949-2_25}\n}"
+  },
+  {
+    "id": "ecai",
+    "type": "peer",
+    "title": "CLCE: An Approach to Refining Cross-Entropy and Contrastive Learning for Optimized Learning Fusion",
+    "authors": [
+      "Zijun Long",
+      "Lipeng Zhuang",
+      "George Killick",
+      "Zaiqiao Meng",
+      "Richard McCreadie",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "European Conference on Artificial Intelligence (ECAI)",
+    "year": "2024",
+    "doi": "10.3233/FAIA240691",
+    "proceedings": "https://eprints.gla.ac.uk/330428/",
+    "equal_contributors": [],
+    "description": "Combines label-aware contrastive learning with cross-entropy to improve image recognition and representation learning while reducing reliance on very large batches.",
+    "thumb_title": "Classification and contrastive learning",
+    "thumb_class": "ce",
+    "thumb_venue": "ECAI 2024",
+    "bib": "@inproceedings{long2024clce,\n  title={CLCE: An Approach to Refining Cross-Entropy and Contrastive Learning for Optimized Learning Fusion},\n  author={Long, Zijun and Zhuang, Lipeng and Killick, George and Meng, Zaiqiao and McCreadie, Richard and Aragon-Camarasa, Gerardo},\n  booktitle={European Conference on Artificial Intelligence (ECAI)},\n  year={2024},\n  doi={10.3233/FAIA240691}\n}"
+  },
+  {
+    "id": "foldback",
+    "type": "pre",
+    "title": "FoldBack: Self-Correcting Masked Generative Policy for Long-Horizon Garment Folding",
+    "authors": [
+      "Lipeng Zhuang",
+      "Shiyu Fan",
+      "Yingdong Ru",
+      "Zhuo He",
+      "Florent P. Audonnet",
+      "Paul Henderson",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "arXiv preprint",
+    "year": "2026",
+    "arxiv": "2610.10462",
+    "description": "A self-correcting policy for long-horizon garment folding that verifies grasps, rolls back unsuccessful interactions and selectively repairs action segments before continuing execution.",
+    "bib": "@misc{zhuang2026foldback,\n  title={FoldBack: Self-Correcting Masked Generative Policy for Long-Horizon Garment Folding},\n  author={Zhuang, Lipeng and Fan, Shiyu and Ru, Yingdong and He, Zhuo and Audonnet, Florent P. and Henderson, Paul and Aragon-Camarasa, Gerardo},\n  year={2026},\n  eprint={2610.10462},\n  archivePrefix={arXiv}\n}",
+    "img": "foldback-figure1.png",
+    "equal_contributors": [],
+    "status": "under review",
+    "project": "https://anonymous.4open.science/r/FoldBack-13B4"
+  },
+  {
+    "id": "clothcode",
+    "type": "pre",
+    "title": "ClothCode: Generative Modeling for Garment State Estimation and Dynamics Prediction",
+    "authors": [
+      "Yingdong Ru",
+      "Lipeng Zhuang",
+      "Shiyu Fan",
+      "Zhuo He",
+      "Florent P. Audonnet",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "arXiv preprint",
+    "year": "2026",
+    "arxiv": "2610.14200",
+    "description": "A shared discrete representation for reconstructing cloth states and forecasting action-conditioned garment dynamics, evaluated within real-world model-predictive control.",
+    "bib": "@misc{ru2026clothcode,\n  title={ClothCode: Generative Modeling for Garment State Estimation and Dynamics Prediction},\n  author={Ru, Yingdong and Zhuang, Lipeng and Fan, Shiyu and He, Zhuo and Audonnet, Florent P. and Aragon-Camarasa, Gerardo},\n  year={2026},\n  eprint={2610.14200},\n  archivePrefix={arXiv}\n}",
+    "img": "clothcode-figure1.png",
+    "equal_contributors": [],
+    "status": "under review"
+  },
+  {
+    "id": "continuous",
+    "type": "pre",
+    "title": "Continuous-Time Cloth Dynamics with Physics-Informed Neural ODEs",
+    "authors": [
+      "Yingdong Ru",
+      "Lipeng Zhuang",
+      "Zhuo He",
+      "Gerardo Aragon-Camarasa"
+    ],
+    "venue": "arXiv preprint",
+    "year": "2026",
+    "arxiv": "2610.14342",
+    "description": "A physics-informed continuous-time solver for cloth dynamics that can be queried at arbitrary timestamps and remains robust when observations are sparse or noisy.",
+    "bib": "@misc{ru2026continuouscloth,\n  title={Continuous-Time Cloth Dynamics with Physics-Informed Neural ODEs},\n  author={Ru, Yingdong and Zhuang, Lipeng and He, Zhuo and Aragon-Camarasa, Gerardo},\n  year={2026},\n  eprint={2610.14342},\n  archivePrefix={arXiv}\n}",
+    "img": "continuous-figure1.png",
+    "equal_contributors": [
+      "Yingdong Ru",
+      "Lipeng Zhuang"
+    ],
+    "status": "under review"
+  }
+]
